@@ -1,0 +1,15 @@
+You are assisting with the VELOCITY project, an Unreal Engine 5 endless runner.
+
+I have a package containing ten original Mixamo FBX animation assets and an animation manifest. Treat the manifest as an inventory and planning reference, not proof that the clips have already been imported or tested.
+
+Your task:
+1. Propose a safe Unreal Engine 5 import workflow for the supplied FBX files.
+2. Explain how to import the final character skeletal mesh first, then import animation-only FBX files against the correct Skeleton.
+3. Explain how to verify skeleton compatibility and use IK Rig/IK Retargeter if required.
+4. Design an Animation Blueprint state machine for idle, running, jump, slide, fall, landing/recovery, turn transition and skateboard ability.
+5. Separate animation playback from gameplay movement. For a three-lane runner, lane movement should be controlled by the character movement/gameplay system; turning animation is visual feedback.
+6. Explain root-motion decisions per animation and recommend an in-place workflow where appropriate.
+7. Provide concrete Blueprint node logic and/or C++ classes only after stating assumptions.
+8. Include a test checklist for foot alignment, looping, transitions, root movement, collision capsule fit and recovery behavior.
+
+Do not claim you have imported, opened, previewed or tested any FBX unless that has actually happened in Unreal Engine. Do not invent clip contents or frame ranges. If information is missing, explain how I can inspect it in the Unreal animation editor.

@@ -1,0 +1,6 @@
+{
+  "name": "VELOCITY",
+  "description": "Realistic modern metropolitan 3D city environment for a third-person endless runner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
